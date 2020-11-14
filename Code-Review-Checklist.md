@@ -12,3 +12,6 @@
 ## Code formatting
 * Use Flask8 corrections.
 * Understanable comment.
+
+## Minor
+* Use of good English.
