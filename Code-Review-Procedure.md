@@ -1,6 +1,6 @@
 * Preconditions 
   * Code review checklists.
-  *  Use Pycharm to find syntax errors
+  *  Use Pycharm to find syntax errors.
 * During the reviews
   * Review
     * Follow code review checklists. 
