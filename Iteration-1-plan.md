@@ -1,4 +1,3 @@
-# Iteration 1 Plan   
 ## Goal  
 - Finished project proposal.
 - Create Django project mockup.
@@ -6,6 +5,7 @@
 - Set up the environment for this project.
 - Create project repository.
 - Draw Page styling for html page.
+- Create a initial LineBot template.
 
 ## Features    
 - Homapage.
