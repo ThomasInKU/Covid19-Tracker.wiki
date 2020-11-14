@@ -17,4 +17,4 @@
 * Understandable comments.
 
 ## Minor
-* Use of good English, readable and grammar is correct.
+* Use of good English, readable and correct grammar.
