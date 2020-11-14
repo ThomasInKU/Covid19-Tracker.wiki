@@ -24,5 +24,6 @@ __What have we done?__
 __What needs improvement?__
 - Our team needs more communicated.
 - Our work almost too late.
+- Our team starting project too late.
 
 
