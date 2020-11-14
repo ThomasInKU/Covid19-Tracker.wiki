@@ -1,6 +1,6 @@
 ##  Important files code
 * URLs
-  * Code should navigate to the right pages.
+  * Code have to navigate to the right pages.
 * Views
   * Method in views file can render to the right templates.
 * Settings
