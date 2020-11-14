@@ -8,7 +8,7 @@
 * Templates
   * Have the base template to reduce duplicate code.
   * Every feature in the template should be usable.
-* Test
+* Tests
   * Code coverage is high(80 % or higher).
   * Unittest can test most parts of the code.
 
