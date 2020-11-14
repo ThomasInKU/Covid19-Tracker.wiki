@@ -4,7 +4,7 @@
 * Views
   *  Method in views file can render to the right templates.
 * Settings
-  * Settings file should have a redirect for login, log out, and authentic.
+  * Settings file should have redirect for login, log out, and authentic.
 * Templates
   * Have the base template to reduce duplicate code.
   * Every feature in the template should be usable.
