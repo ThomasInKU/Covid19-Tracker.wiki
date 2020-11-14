@@ -2,11 +2,11 @@
 * URLs
   * Code should navigate to the right pages.
 * Views
-  *  Method in views file can render to the right templates.
+  * Method in views file can render to the right templates.
 * Settings
-  * Settings file should have redirect for login, log out, and authentic.
+  * Settings file should have redirect for login, log out, and authentication.
 * Templates
-  * Have the base template to reduce duplicate code.
+  * Have the base template to reduce duplicate codes.
   * Every feature in the template should be usable.
 * Tests
   * Code coverage is high(80 % or higher).
