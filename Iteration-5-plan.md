@@ -4,7 +4,8 @@
 - Add Thailand clickable map.
 
 ## Features    
-- User not select their country in the first time their access our detail page (our web-appliction can know user location).
+- User not select their country in the first time that their access our detail page our web-appliction can know user location and select
+their country as a default country to display a covid data.
 - Clickable Thailand maps that report the covid 19 for selected province.
 
 ## Acceptance Criteria
