@@ -14,9 +14,10 @@ their country as a default country to display a covid data.
 
 ## Retrospective
 __What have we done?__
-- TBA
+- Clickable maps work correctly
+- Our website in cloud server work correctly
 
 __What needs improvement?__
-- TBA
+- We have many unnecessary branch
 
 
