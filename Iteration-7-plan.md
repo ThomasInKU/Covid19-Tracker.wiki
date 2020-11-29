@@ -10,8 +10,9 @@
 - LineBot can send daily message with pinned areas.
 
 ## Acceptance Criteria
-- All unittests passed.
-- Our code easy to read and understanding
+- All unit tests pass.
+- All basic features pass.
+- Our code easy to read and understandable.
 
 ## Retrospective
 __What have we done?__
