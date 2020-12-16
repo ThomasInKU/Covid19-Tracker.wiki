@@ -16,9 +16,9 @@
 
 ## Retrospective
 __What have we done?__
-- TBA
+- User can track their interesting area.
 
 __What needs improvement?__
-- TBA
+- None
 
 
