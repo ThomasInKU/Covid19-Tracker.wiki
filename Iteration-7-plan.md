@@ -6,8 +6,8 @@
 - Add more docstrings.
 
 ## Features    
-- Map at detail page can move along selected country.
-- LineBot can send daily message with pinned areas.
+- Map at detail page can move along a selected country.
+- LineBot can send a daily messages with pinned areas.
 
 ## Acceptance Criteria
 - All unit tests pass.
@@ -16,8 +16,8 @@
 
 ## Retrospective
 __What have we done?__
-- TBA
+- Create more unittests (code coverage increased to 90%)
 
 __What needs improvement?__
-- TBA
+- Linebot can/t send daily message 
 
